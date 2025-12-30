@@ -1,0 +1,21 @@
+*&---------------------------------------------------------------------*
+*& Report  ZRCM_TEST
+*&
+*&---------------------------------------------------------------------*
+*&
+*&
+*&---------------------------------------------------------------------*
+REPORT ZINVRCM_DELETE.
+SELECTION-SCREEN BEGIN OF BLOCK MERKMALE2 WITH FRAME TITLE TEXT-001.
+PARAMETERS : GJAHR LIKE ZRCM_DATA_DET-GJAHR,
+             VBELN LIKE ZRCM_DATA_DET-VBELN,
+             BUPLA LIKE ZRCM_DATA_DET-BUPLA.
+SELECTION-SCREEN END OF BLOCK MERKMALE2 .
+
+*SELECT * FROM ZRCM_DATA_DET INto TABLE  WHERE GJAHR EQ GJAHR AND VBELN EQ VBELN AND BUPLA EQ BUPLA.
+*IF SY-SUBRC EQ 0.
+  DELETE FROM ZRCM_DATA_DET WHERE GJAHR EQ GJAHR AND VBELN EQ VBELN AND BUPLA EQ BUPLA.
+*ENDIF.
+IF SY-SUBRC EQ 0.
+  MESSAGE 'DATA DELETED' TYPE 'E'.
+ENDIF.

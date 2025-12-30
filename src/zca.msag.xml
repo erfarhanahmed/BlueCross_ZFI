@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_MSAG" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <T100A>
+    <ARBGB>ZCA</ARBGB>
+    <MASTERLANG>E</MASTERLANG>
+    <STEXT>Cash Limit</STEXT>
+   </T100A>
+   <T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZCA</ARBGB>
+     <MSGNR>001</MSGNR>
+     <TEXT>Cash payment not to exceed Rs 20,000</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZCA</ARBGB>
+     <MSGNR>002</MSGNR>
+     <TEXT>CASH PAYMENT SHOULD NOT EXCEED RS.20000</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZCA</ARBGB>
+     <MSGNR>003</MSGNR>
+     <TEXT>ENTER A VALID BUSINESS AREA</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZCA</ARBGB>
+     <MSGNR>004</MSGNR>
+     <TEXT>BASE LINE DATE CHANGE AS PER GR DATE</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZCA</ARBGB>
+     <MSGNR>005</MSGNR>
+     <TEXT>ENTER BUSINESS PLACE</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZCA</ARBGB>
+     <MSGNR>006</MSGNR>
+     <TEXT>PC9999-PLEASE CORRECT</TEXT>
+    </T100>
+   </T100>
+  </asx:values>
+ </asx:abap>
+</abapGit>
